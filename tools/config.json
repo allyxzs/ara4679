@@ -1,0 +1,33 @@
+{
+ "n": 4679,
+ "name": "Educational Robotics Curator",
+ "function": "educational robotics curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#7400b8",
+ "layout": "bench",
+ "port": 46790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (classroom robots)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"36\" y=\"44\" width=\"48\" height=\"38\" rx=\"10\" fill=\"none\" stroke=\"#7400b8\" stroke-width=\"6\"/><circle cx=\"52\" cy=\"62\" r=\"5\" fill=\"#7400b8\"/><circle cx=\"68\" cy=\"62\" r=\"5\" fill=\"#7400b8\"/><path d=\"M60 44 V30 M60 30 l12 -8 M30 96 h60 M44 82 v10 M76 82 v10\" stroke=\"#7400b8\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
